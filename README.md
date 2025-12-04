@@ -9,7 +9,7 @@
 
 ---
 
-### 👋 Hello! My name is David, and I'm a student of Multiplatform Application Development (DAM)
+### 👋 Hi! My name is David, and I'm a student of Multiplatform Application Development (DAM)
 💻 I'm training to become a multiplatform developer: mobile apps, desktop applications, APIs, and databases.
 🚀 I upload personal projects made with Java, JavaScript, HTML and CSS. Soon also Python (automation, APIs, etc.).
 📌 This GitHub profile is where I share and document my journey as a developer in progress.
