@@ -4,7 +4,7 @@
 
 <h1 align="center">👋 Hi, I’m David Sanara</h1>
 <p align="center"><strong>Software Developer · Java Backend · Multiplatform Applications</strong></p>
-<p align="center"><a href="https://zarot.app">Zarot — Live project</a> · <a href="#english">English</a> · <a href="#español">Español</a></p>
+<p align="center"><a href="https://david-sanara.github.io/landing-page-personal/">🌐 Personal portfolio / Web personal</a> · <a href="https://zarot.app">Zarot — Live project</a> · <a href="#english">English</a> · <a href="#español">Español</a></p>
 
 ## 👨‍💻 About me · English
 
@@ -53,11 +53,21 @@ Plataforma web de fantasía en producción con creador de personajes, mapas inte
 
 [![Visit Zarot](https://img.shields.io/badge/Explore-Zarot-385A78?style=flat-square&logo=googlechrome&logoColor=white)](https://zarot.app)
 
-### 📱 [AppXMen](https://github.com/david-sanara/AppXMen) — Android application
+### 📱 [AppXMen](https://github.com/david-sanara/AppXMen) — Academic Android project
 
-Native Android project built with Kotlin and Jetpack Compose, using MVVM, Retrofit, Coil and coroutines to consume a REST-style JSON endpoint.
+Educational Android prototype built with Kotlin and Jetpack Compose, using MVVM, Retrofit, Coil and coroutines to consume a mock JSON API. Not a commercial or production-ready app.
 
-Proyecto Android nativo que demuestra arquitectura MVVM, consumo de datos remotos y gestión de estados de interfaz. Developed as part of my DAM studies / desarrollado durante mis estudios de DAM.
+Prototipo académico desarrollado durante mis estudios de DAM para practicar arquitectura MVVM, consumo de datos remotos y gestión del estado de la interfaz. No es una aplicación comercial ni lista para producción.
+
+### 🌐 [Human & Code](https://david-sanara.github.io/landing-page-personal/) — Personal portfolio / Web personal
+
+A bilingual portfolio combining my professional journey, technical skills, projects and personal interests. Built with native web technologies, responsive layouts and automated browser and accessibility checks. An evolving project with WCAG 2.2 AA as an accessibility target.
+
+Portfolio bilingüe que reúne mi trayectoria, conocimientos técnicos, proyectos y aficiones. Desarrollado con tecnologías web nativas, diseño adaptable y pruebas automatizadas de navegador y accesibilidad. En evolución, con WCAG 2.2 AA como objetivo.
+
+**Stack:** HTML · CSS · GitHub Pages · GitHub Actions · Playwright · axe-core (testing)
+
+[Visit portfolio / Visitar web](https://david-sanara.github.io/landing-page-personal/) · [Source / Código](https://github.com/david-sanara/landing-page-personal)
 
 ---
 
