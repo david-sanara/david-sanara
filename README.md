@@ -1,20 +1,31 @@
-<h1 align="center">David Sanara</h1>
+<p align="center">
+  <img src="david-sanara-banner.png" alt="David Sanara — profile banner" width="100%">
+</p>
+
+<h1 align="center">👋 Hi, I’m David Sanara</h1>
 <p align="center"><strong>Software Developer · Java Backend · Multiplatform Applications</strong></p>
 <p align="center"><a href="https://zarot.app">Zarot — Live project</a> · <a href="#english">English</a> · <a href="#español">Español</a></p>
 
-## English
+## 👨‍💻 About me · English
 
 I'm a software developer focused on Java backend development and multiplatform applications. I hold a qualification in Multiplatform Application Development (DAM) and combine professional software development with independent projects.
 
 My professional experience includes REST APIs, batch processing, automated testing, application modernization and deployment in enterprise environments. I am particularly interested in software architecture, security, accessibility and building products that people can actually use.
 
-## Español
+## 👨‍💻 Sobre mí · Español
 
 Soy desarrollador de software especializado en backend Java y desarrollo de aplicaciones multiplataforma. Titulado en Desarrollo de Aplicaciones Multiplataforma (DAM), compagino mi actividad profesional con el desarrollo de productos propios.
 
 Mi experiencia profesional incluye APIs REST, procesamiento por lotes, pruebas automatizadas, modernización de aplicaciones y despliegues en entornos empresariales. Me interesan especialmente la arquitectura de software, la seguridad, la accesibilidad y la creación de productos útiles.
 
-## Technologies / Tecnologías
+## 🧰 Technologies / Tecnologías
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,kotlin,ts,js,react,vite,html,css&perline=9" alt="Java, Spring, Kotlin, TypeScript, JavaScript, React, Vite, HTML and CSS" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,firebase,maven,gradle,git,linux,py&perline=9" alt="PostgreSQL, MySQL, Supabase, Firebase, Maven, Gradle, Git, Linux and Python" />
+</p>
 
 | Area / Área | Technologies / Tecnologías |
 | --- | --- |
@@ -26,9 +37,9 @@ Mi experiencia profesional incluye APIs REST, procesamiento por lotes, pruebas a
 | Infrastructure | Firebase Hosting, OpenShift, Linux |
 | Additional tools | Python, IntelliJ IDEA, Android Studio, Eclipse |
 
-## Featured projects / Proyectos destacados
+## 🚀 Featured projects / Proyectos destacados
 
-### [Zarot](https://zarot.app) — Independent web application
+### 🌍 [Zarot](https://zarot.app) — Independent web application
 
 A live fantasy world-building platform featuring a character creator, interactive maps, lore, community features and AI-assisted illustrations.
 
@@ -40,7 +51,9 @@ Plataforma web de fantasía en producción con creador de personajes, mapas inte
 
 **Source code:** private / privado.
 
-### [AppXMen](https://github.com/david-sanara/AppXMen) — Android application
+[![Visit Zarot](https://img.shields.io/badge/Explore-Zarot-385A78?style=flat-square&logo=googlechrome&logoColor=white)](https://zarot.app)
+
+### 📱 [AppXMen](https://github.com/david-sanara/AppXMen) — Android application
 
 Native Android project built with Kotlin and Jetpack Compose, using MVVM, Retrofit, Coil and coroutines to consume a REST-style JSON endpoint.
 
@@ -48,6 +61,6 @@ Proyecto Android nativo que demuestra arquitectura MVVM, consumo de datos remoto
 
 ---
 
-I use this profile to share selected personal projects and document my work as a software developer.
+Thanks for visiting! I use this profile to share selected personal projects and document my work as a software developer.
 
-Utilizo este perfil para compartir proyectos personales seleccionados y documentar mi trabajo como desarrollador de software.
+¡Gracias por visitar mi perfil! Aquí comparto proyectos personales seleccionados y documento mi trabajo como desarrollador de software.
