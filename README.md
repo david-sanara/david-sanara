@@ -1,35 +1,53 @@
-<p align="center">
-  <img src="david-sanara-banner.png" alt="Banner" width="100%">
-</p>
+<h1 align="center">David Sanara</h1>
+<p align="center"><strong>Software Developer · Java Backend · Multiplatform Applications</strong></p>
+<p align="center"><a href="https://zarot.app">Zarot — Live project</a> · <a href="#english">English</a> · <a href="#español">Español</a></p>
 
-### 👋 ¡Hola! Soy David, estudiante de Desarrollo de Aplicaciones Multiplataforma (DAM)
-💻 Me estoy formando como programador multiplataforma: aplicaciones móviles, de escritorio, APIs y bases de datos.
-🚀 Subo proyectos personales hechos en Java, JavaScript, HTML y CSS. Pronto también en Python (automatización, APIs y más).
-📌 Uso este perfil para documentar y compartir mi progreso como programador.
+## English
+
+I'm a software developer focused on Java backend development and multiplatform applications. I hold a qualification in Multiplatform Application Development (DAM) and combine professional software development with independent projects.
+
+My professional experience includes REST APIs, batch processing, automated testing, application modernization and deployment in enterprise environments. I am particularly interested in software architecture, security, accessibility and building products that people can actually use.
+
+## Español
+
+Soy desarrollador de software especializado en backend Java y desarrollo de aplicaciones multiplataforma. Titulado en Desarrollo de Aplicaciones Multiplataforma (DAM), compagino mi actividad profesional con el desarrollo de productos propios.
+
+Mi experiencia profesional incluye APIs REST, procesamiento por lotes, pruebas automatizadas, modernización de aplicaciones y despliegues en entornos empresariales. Me interesan especialmente la arquitectura de software, la seguridad, la accesibilidad y la creación de productos útiles.
+
+## Technologies / Tecnologías
+
+| Area / Área | Technologies / Tecnologías |
+| --- | --- |
+| Backend | Java, Spring Boot, Spring Batch, REST APIs |
+| Web | TypeScript, JavaScript, React, Vite, HTML, CSS |
+| Mobile | Kotlin, Jetpack Compose, Kotlin Multiplatform |
+| Data | PostgreSQL, MySQL, Supabase, JDBC, JPA |
+| Quality & delivery | JUnit, Mockito, Maven, Gradle, Git, SonarQube |
+| Infrastructure | Firebase Hosting, OpenShift, Linux |
+| Additional tools | Python, IntelliJ IDEA, Android Studio, Eclipse |
+
+## Featured projects / Proyectos destacados
+
+### [Zarot](https://zarot.app) — Independent web application
+
+A live fantasy world-building platform featuring a character creator, interactive maps, lore, community features and AI-assisted illustrations.
+
+Plataforma web de fantasía en producción con creador de personajes, mapas interactivos, historias, comunidad e ilustraciones asistidas por IA.
+
+**Stack:** React · TypeScript · Vite · Supabase · Firebase Hosting
+
+**Engineering:** separate beta and production environments, automated tests, responsive design, Spanish/English internationalization and accessibility improvements.
+
+**Source code:** private / privado.
+
+### [AppXMen](https://github.com/david-sanara/AppXMen) — Android application
+
+Native Android project built with Kotlin and Jetpack Compose, using MVVM, Retrofit, Coil and coroutines to consume a REST-style JSON endpoint.
+
+Proyecto Android nativo que demuestra arquitectura MVVM, consumo de datos remotos y gestión de estados de interfaz. Developed as part of my DAM studies / desarrollado durante mis estudios de DAM.
 
 ---
 
-### 👋 Hi! My name is David, and I'm a student of Multiplatform Application Development (DAM)
-💻 I'm training to become a multiplatform developer: mobile apps, desktop applications, APIs, and databases.
-🚀 I upload personal projects made with Java, JavaScript, HTML and CSS. Soon also Python (automation, APIs, etc.).
-📌 This GitHub profile is where I share and document my journey as a developer in progress.
+I use this profile to share selected personal projects and document my work as a software developer.
 
-### 🧰 Tecnologías que estoy utilizando
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,js,python,html,css,mysql,mongodb,linux,vscode,eclipse,intellij&theme=light" alt="Tech stack" />
-</p>
-
----
-
-### 📌 Herramientas y entornos
-
-- **Lenguajes**: Java, JavaScript, Python, Bash, Batch  
-- **Bases de datos**: MySQL, MongoDB  
-- **IDE/Edición**: Visual Studio Code, Eclipse, IntelliJ IDEA  
-- **ORM y acceso a datos**: JDBC, JPA  
-- **Diagramas**: UML, Diagramas E/R, Draw.io, Mermaid  
-- **Sistemas**: Linux, máquinas virtuales  
-- **Otras herramientas**: MySQL Workbench, StackEdit, GitHub Pages  
-- **Otros conocimientos**: Uso inicial de APIs REST
-- **Idiomas**: Español, inglés, francés
+Utilizo este perfil para compartir proyectos personales seleccionados y documentar mi trabajo como desarrollador de software.
