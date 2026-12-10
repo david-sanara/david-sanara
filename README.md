@@ -1,8 +1,9 @@
 <p align="center">
-  <a href="https://david-sanara.web.app/"><img src="human-code-banner.svg" alt="Human &amp; Code — David Sanara. Dos facetas, una identidad. Two sides, one identity." width="100%"></a>
+  <a href="https://david-sanara.web.app/"><img src="human-code-banner.svg" alt="Human &amp; Code — David Sánchez (David Sanara). Dos facetas, una identidad. Two sides, one identity." width="100%"></a>
 </p>
 
-<h1 align="center">Hi, I'm David Sanara · Hola, soy David</h1>
+<h1 align="center">David Sánchez (David Sanara)</h1>
+<p align="center">Hi, I'm David · Hola, soy David</p>
 <p align="center"><strong>Java Backend Developer · Multiplatform Applications · Applied AI</strong></p>
 <p align="center"><a href="https://david-sanara.web.app/index-en.html">Portfolio (EN)</a> · <a href="https://david-sanara.web.app/">Portfolio (ES)</a> · <a href="https://www.linkedin.com/in/david-s%C3%A1nchez-arag%C3%B3n-8b16b442/">LinkedIn</a></p>
 
@@ -15,7 +16,7 @@ Desarrollador backend Java en VASS y creador de Zarot. Me interesan el software 
 **Backend:** Java · Spring Boot · Spring Batch · REST APIs · Microservices  
 **Web & mobile:** HTML · CSS · JavaScript · TypeScript · React · Kotlin · Jetpack Compose  
 **Data & infrastructure:** SQL · PostgreSQL · MySQL · Supabase · Firebase Hosting · OpenShift  
-**Quality & delivery:** JUnit · Mockito · Git · Maven · Gradle · SonarQube · GitHub Actions
+**Quality & delivery:** JUnit · Mockito · Git · Maven · Gradle · SonarQube · GitHub Actions  
 **Development & diagnostics:** IntelliJ IDEA · Eclipse · VS Code · Python · Logs · Actuator
 
 [Full toolkit & AI / Tecnologías e IA](https://david-sanara.web.app/technologies.html)
